@@ -1,6 +1,6 @@
 # Seif Mohamed Abdelrady — Software Engineer Portfolio
 
-**Live Portfolio:** [https://ahmed-gamal-portfolio-alpha.vercel.app/](https://ahmed-gamal-portfolio-alpha.vercel.app/)
+**Live Portfolio:** [https://seif-mohamed-portfolio-sigma.vercel.app/](https://seif-mohamed-portfolio-sigma.vercel.app/)
 
 Personal software engineering portfolio showcasing cross-platform **Flutter & Dart** mobile applications and responsive web experiences, designed in a **Warm Editorial Atelier** aesthetic with semantic HTML5, modern CSS3, vanilla JavaScript, and GSAP/ScrollTrigger motion.
 
@@ -11,7 +11,7 @@ Personal software engineering portfolio showcasing cross-platform **Flutter & Da
 | Project | Platform | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **FIXO · Home Services** | Flutter Mobile & Web | Bilingual (English & Arabic RTL) Egyptian home-services marketplace with customer, professional, and admin flows backed by NestJS & PostgreSQL. | [Web Demo](https://fixo-web-blue.vercel.app/) · [GitHub](https://github.com/Seif928/Fixo) |
-| **Twilight Perfume Store** | Responsive Web | Arabic RTL perfume storefront built with Next.js, React, TypeScript, and Supabase with filterable catalog, persistent cart, checkout, and order tracking. | [Live Website](https://twilight-perfume-store-git-design-stitch-ui-seifm8012-9240.vercel.app/?_vercel_share=LEdVL4JYeBsl48TbXAZWP2h3jsZoy2XS) |
+| **Twilight Perfume Store** | Responsive Web | Arabic RTL perfume storefront built with Next.js, React, TypeScript, and Supabase with filterable catalog, persistent cart, checkout, and order tracking. | [Live Website](https://twilight-perfume-store.vercel.app/) |
 | **Tawsela · توصيلة** | Flutter Mobile & Web | Arabic ride-booking application for Egypt with interactive map pickup/destination selection and driver trip workflows on Firebase. | [Web Demo](https://tawsela-kappa.vercel.app/) · [GitHub](https://github.com/Seif928/Tawsela-App) |
 | **Verve Store** | Flutter Mobile & Web | Bilingual multi-category e-commerce application with product discovery, favorites, cart, customer accounts, and Node.js order API checkout. | [Web Demo](https://verve-store-delta.vercel.app/) · [GitHub](https://github.com/Seif928/E_commerce_app) |
 | **Al Akhbar (News App)** | Flutter Mobile & Web | Bilingual news reader featuring categorized headlines, article search, saved bookmarks, and adaptive light/dark themes with Cubit & Firebase. | [Web Demo](https://news-app-five-kappa-90.vercel.app/) · [GitHub](https://github.com/Seif928/news_paper_app) |
