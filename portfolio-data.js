@@ -251,7 +251,7 @@ const portfolioData = {
         }
       ],
       urls: {
-        live: "https://twilight-perfume-store.vercel.app/"
+        live: "https://twilight-perfume-store-git-design-stitch-ui-seifm8012-9240.vercel.app?_vercel_share=LEdVL4JYeBsl48TbXAZWP2h3jsZoy2XS"
       },
       tags: ["Next.js", "React", "TypeScript", "Supabase"]
     },
