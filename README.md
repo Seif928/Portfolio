@@ -2,45 +2,71 @@
 
 **Live Portfolio:** [https://seif-mohamed-portfolio-sigma.vercel.app/](https://seif-mohamed-portfolio-sigma.vercel.app/)
 
-Personal software engineering portfolio showcasing cross-platform **Flutter & Dart** mobile applications and responsive web experiences, designed in a **Warm Editorial Atelier** aesthetic with semantic HTML5, modern CSS3, vanilla JavaScript, and GSAP/ScrollTrigger motion.
+Personal software engineering portfolio of **Seif Mohamed Abdelrady** — a Software Engineer and Computer Science graduate (Class of 2026, Grade: Very Good) from the Faculty of Computers and Artificial Intelligence, University of Sadat City, based in Giza, Egypt. Focused on cross-platform **Flutter & Dart** mobile applications, modern **Next.js / React** web development, and structured backend integrations (**NestJS, PostgreSQL, Supabase, Firebase**) with full bilingual English and Arabic RTL support.
 
 ---
 
 ## Featured & Selected Projects
 
-| Project | Platform | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **FIXO · Home Services** | Flutter Mobile & Web | Bilingual (English & Arabic RTL) Egyptian home-services marketplace with customer, professional, and admin flows backed by NestJS & PostgreSQL. | [Web Demo](https://fixo-web-blue.vercel.app/) · [GitHub](https://github.com/Seif928/Fixo) |
-| **Twilight Perfume Store** | Responsive Web | Arabic RTL perfume storefront built with Next.js, React, TypeScript, and Supabase with filterable catalog, persistent cart, checkout, and order tracking. | [Live Website](https://twilight-perfume-store.vercel.app/) |
-| **Tawsela · توصيلة** | Flutter Mobile & Web | Arabic ride-booking application for Egypt with interactive map pickup/destination selection and driver trip workflows on Firebase. | [Web Demo](https://tawsela-kappa.vercel.app/) · [GitHub](https://github.com/Seif928/Tawsela-App) |
-| **Verve Store** | Flutter Mobile & Web | Bilingual multi-category e-commerce application with product discovery, favorites, cart, customer accounts, and Node.js order API checkout. | [Web Demo](https://verve-store-delta.vercel.app/) · [GitHub](https://github.com/Seif928/E_commerce_app) |
-| **Al Akhbar (News App)** | Flutter Mobile & Web | Bilingual news reader featuring categorized headlines, article search, saved bookmarks, and adaptive light/dark themes with Cubit & Firebase. | [Web Demo](https://news-app-five-kappa-90.vercel.app/) · [GitHub](https://github.com/Seif928/news_paper_app) |
-| **Movies** | Flutter Mobile & Web | Movie and TV discovery application with watchlists, viewing history, bilingual English/Arabic UI, and in-app video playback. | [Web Demo](https://movie-app-web-psi.vercel.app/) |
+| Project | Category | Tech Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **FIXO · Home Services** *(Featured)* | Flutter Mobile & Web | `Flutter` `NestJS` `PostgreSQL` `Riverpod` | Egyptian home-services marketplace with bilingual English & Arabic RTL interfaces, light/dark themes, and dedicated customer booking, provider, and admin workflows backed by NestJS & PostgreSQL. | [Web Demo](https://fixo-web-blue.vercel.app/) · [GitHub](https://github.com/Seif928/Fixo) |
+| **Twilight Perfume Store** *(Featured)* | Responsive Web | `Next.js` `React` `TypeScript` `Supabase` | Responsive Arabic RTL perfume storefront serving live catalog data from Supabase with category filters (perfumes, body splash, mukhamaria, body spray), persistent cart, checkout, and order tracking. | [Live Website](https://twilight-perfume-store.vercel.app/) |
+| **Tawsela · توصيلة** | Flutter Mobile & Web | `Flutter` `Dart` `Firebase` `Arabic RTL` | Arabic ride-booking application for Egypt where riders select pickup and destination points on an interactive Cairo map and approved drivers accept requests and manage trips. | [Web Demo](https://tawsela-kappa.vercel.app/) · [GitHub](https://github.com/Seif928/Tawsela-App) |
+| **Verve Store** | Flutter Mobile & Web | `Flutter` `Firebase` `Node.js` `E-commerce` | Bilingual e-commerce storefront with product browsing, live search, wishlist, shopping cart, customer accounts, and checkout backed by a Node.js order API. | [Web Demo](https://verve-store-delta.vercel.app/) · [GitHub](https://github.com/Seif928/E_commerce_app) |
+| **News App (Al Akhbar)** | Flutter Mobile & Web | `Flutter` `Dart` `Cubit` `Firebase` | Bilingual news reader featuring categorized headlines, regional feeds, article search, saved bookmarks, and adaptive light and dark themes. | [Web Demo](https://news-app-five-kappa-90.vercel.app/) · [GitHub](https://github.com/Seif928/news_paper_app) |
+| **Movies** | Flutter Mobile & Web | `Flutter` `Dart` `Firebase` `Video Playback` | Movie and TV series discovery app with watchlists, viewing history, bilingual English and Arabic RTL interfaces, and a Free Cinema collection of licensed short films with built-in video playback. | [Web Demo](https://movie-app-web-psi.vercel.app/) |
 
 ---
 
-## Architecture & Engineering Highlights
+## Technical Skills & Stack
 
-- **Zero-Build Editorial Frontend:** Semantic `index.html`, token-driven `styles.css`, data-driven hydration in `app.js` + `portfolio-data.js`, and progressive motion in `motion.js`.
-- **Interactive Device Galleries & Full-Screen Lightbox:** 57 verified project slides across 6 real projects with composite iPhone/Android frames, touch swipe gestures, keyboard navigation, focus trapping, `inert` background management, and progressive WebP loading with automatic PNG fallback.
-- **Performance & Accessibility:** Instant Hero LCP rendering, responsive breakpoint symmetry (`320px` to `1920px`), `prefers-reduced-motion` support, and WCAG AA contrast and touch targets (`44×44 px`).
+- **Mobile Development:** Flutter, Dart, BLoC / Cubit, Riverpod, Clean Architecture, Firebase
+- **Backend & Data:** NestJS, TypeScript, PostgreSQL, Prisma, Supabase, Django, Node.js, REST APIs
+- **Frontend & Web:** Next.js, React, HTML5, CSS3, JavaScript
+- **Problem Solving & Core:** Algorithms, Data Structures, OOP, Python, C++, C#
+- **Development Tools:** Git, GitHub Actions CI, Hive, Dio, Vercel
 
 ---
 
-## Run Locally
+## Education & Certifications
 
-Serve the repository root with any static HTTP server:
+### Education
+- **B.Sc. in Computer Science & Artificial Intelligence** — Faculty of Computers and Artificial Intelligence, University of Sadat City *(Class of 2026 · Grade: Very Good)*
 
-```bash
-python -m http.server 8000
-```
+### Certifications
+- **Artificial Intelligence and Machine Learning** — Information Technology Institute (ITI)
+- **Python** — Faculty of Computers and Artificial Intelligence, Sadat City
+- **Problem Solving** — Coach Academy
+- **AWS Academy Graduate** — Machine Learning for Natural Language Processing
+- **AWS Academy Graduate** — Cloud Foundations
 
-Then open `http://localhost:8000`.
+---
+
+## Experience
+
+- **Data Entry** — *BreadFast, Cairo* (`Apr 2024 – Mar 2026`)
+  Managed product and inventory data, verified warehouse information before updating the system, and maintained accurate records with high attention to detail.
+- **Calisthenics Coach** — *Body Fit Gym, Cairo* (`Apr 2022 – Present`)
+  Designed personalized training programs, helped clients build strength and master calisthenics skills, and monitored progress to adjust training plans.
+
+---
+
+## Portfolio Architecture
+
+- **Zero-Build Editorial Frontend:** Semantic `index.html`, token-driven `styles.css`, single-source-of-truth configuration in `portfolio-data.js`, dynamic DOM hydration in `app.js`, and progressive scroll choreography in `motion.js`.
+- **Interactive Project Galleries & Full-Screen Lightbox:** 57 verified project screenshots across 6 applications with keyboard navigation, touch swipe support, focus trapping, and WebP/PNG progressive delivery.
+- **Run Locally:**
+  ```bash
+  python -m http.server 8000
+  ```
+  Then open `http://localhost:8000`.
 
 ---
 
 ## Contact
 
+- **Live Portfolio:** [seif-mohamed-portfolio-sigma.vercel.app](https://seif-mohamed-portfolio-sigma.vercel.app/)
 - **LinkedIn:** [Seif Mohamed Abdelrady](https://www.linkedin.com/in/seif-m-1b8766309/)
 - **GitHub:** [github.com/Seif928](https://github.com/Seif928)
 - **Email:** [popccc12345@gmail.com](mailto:popccc12345@gmail.com)
