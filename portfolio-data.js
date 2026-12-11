@@ -308,7 +308,7 @@ const portfolioData = {
       title: "Verve Store",
       category: "flutter",
       description:
-        "A bilingual storefront with product browsing, a cart, customer accounts, and checkout backed by a Node.js order API.",
+        "A bilingual storefront with product browsing, a smart Verve AI shopping assistant, a cart, customer accounts, and checkout backed by Firebase.",
       statusNote: "Browse publicly · Sign in for cart & checkout",
       screenshots: [
         {
@@ -380,13 +380,23 @@ const portfolioData = {
           src: "assets/projects/verve/checkout-dark.png",
           label: "Checkout · Dark",
           alt: "Verve Store checkout preview showing delivery, payment methods, and order summary in dark mode"
+        },
+        {
+          src: "assets/projects/verve/chatbot-dark.png",
+          label: "Verve AI · English",
+          alt: "Verve AI smart shopping assistant in English dark mode with quick reply chips"
+        },
+        {
+          src: "assets/projects/verve/chatbot-ar-dark.png",
+          label: "Verve AI · Arabic RTL",
+          alt: "Verve AI smart shopping assistant in Arabic RTL dark mode showing top-rated product cards"
         }
       ],
       urls: {
         demo: "https://verve-store-brown.vercel.app/",
         github: "https://github.com/Seif928/E_commerce_app"
       },
-      tags: ["Flutter", "Firebase", "Node.js", "E-commerce"]
+      tags: ["Flutter", "Firebase", "AI Chatbot", "E-commerce"]
     },
     {
       title: "News App",
