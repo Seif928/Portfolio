@@ -26,7 +26,6 @@ pw_*
 *.log
 *.tmp
 *.bak
-*.pdf
 assets/cv
 assets/cv/**
 .DS_Store

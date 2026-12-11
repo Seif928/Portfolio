@@ -254,6 +254,11 @@
       if (safeCv) {
         heroCvBtn.hidden = false;
         heroCvBtn.href = safeCv;
+        heroCvBtn.addEventListener("click", (e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          e.preventDefault();
+          openCvModal(safeCv, `${fullName} — CV`);
+        });
       } else {
         heroCvBtn.hidden = true;
       }
@@ -432,6 +437,13 @@
             a.target = "_blank";
             a.rel = "noopener noreferrer";
           }
+          if (ch.kind === "cv") {
+            a.addEventListener("click", (e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+              e.preventDefault();
+              openCvModal(ch.href, `${fullName} — CV`);
+            });
+          }
 
           const leftWrap = createEl("span", "channel-btn-left");
           const iconBox = createEl("span", "channel-btn-icon");
@@ -540,6 +552,13 @@
           if (ch.external) {
             a.target = "_blank";
             a.rel = "noopener noreferrer";
+          }
+          if (ch.kind === "cv") {
+            a.addEventListener("click", (e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+              e.preventDefault();
+              openCvModal(ch.href, `${fullName} — CV`);
+            });
           }
           footerLinksEl.appendChild(a);
         });
@@ -1188,6 +1207,100 @@
     if (e.key === "Tab") {
       const focusables = [lightboxClose, lightboxPrev, lightboxNext].filter(
         (btn) => btn && !btn.hidden
+      );
+      if (focusables.length === 0) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+  });
+
+  /* ------------------------------------------------------------------------
+   * CV Preview & Download Modal
+   * ---------------------------------------------------------------------- */
+  const cvModalEl = document.getElementById("cv-modal");
+  const cvModalBackdrop = document.getElementById("cv-modal-backdrop");
+  const cvModalClose = document.getElementById("cv-modal-close");
+  const cvModalTitle = document.getElementById("cv-modal-title");
+  const cvModalFrame = document.getElementById("cv-modal-frame");
+  const cvModalDownload = document.getElementById("cv-modal-download");
+  const cvModalOpen = document.getElementById("cv-modal-open");
+
+  const cvModalState = {
+    lastFocused: null,
+    inertRestore: []
+  };
+
+  function openCvModal(cvUrl, titleText) {
+    if (!cvModalEl || !cvUrl) return;
+    const safeUrl = sanitizeUrl(cvUrl, false);
+    if (!safeUrl) return;
+
+    cvModalState.lastFocused = document.activeElement;
+    if (cvModalTitle && titleText) {
+      cvModalTitle.textContent = titleText;
+    }
+    if (cvModalDownload) {
+      cvModalDownload.href = safeUrl;
+      const filename = safeUrl.split("/").pop()?.split("?")[0] || "CV.pdf";
+      cvModalDownload.setAttribute("download", filename);
+    }
+    if (cvModalOpen) {
+      cvModalOpen.href = safeUrl;
+    }
+    if (cvModalFrame) {
+      cvModalFrame.src = safeUrl;
+    }
+
+    cvModalEl.hidden = false;
+    cvModalState.inertRestore = [];
+    Array.from(document.body.children).forEach((el) => {
+      if (!el || el === cvModalEl) return;
+      cvModalState.inertRestore.push({ el, prev: Boolean(el.inert) });
+      el.inert = true;
+    });
+    document.body.classList.add("lightbox-open");
+    if (window.PortfolioMotion) {
+      window.PortfolioMotion.animateLightboxOpen(cvModalEl);
+    }
+    if (cvModalClose) cvModalClose.focus();
+  }
+
+  function closeCvModal() {
+    if (!cvModalEl || cvModalEl.hidden) return;
+    cvModalEl.hidden = true;
+    cvModalState.inertRestore.forEach(({ el, prev }) => {
+      el.inert = prev;
+    });
+    cvModalState.inertRestore = [];
+    document.body.classList.remove("lightbox-open");
+    if (cvModalFrame) {
+      cvModalFrame.removeAttribute("src");
+    }
+    if (cvModalState.lastFocused && typeof cvModalState.lastFocused.focus === "function") {
+      cvModalState.lastFocused.focus();
+    }
+    cvModalState.lastFocused = null;
+  }
+
+  if (cvModalClose) cvModalClose.addEventListener("click", closeCvModal);
+  if (cvModalBackdrop) cvModalBackdrop.addEventListener("click", closeCvModal);
+
+  document.addEventListener("keydown", (e) => {
+    if (!cvModalEl || cvModalEl.hidden) return;
+    if (e.key === "Escape") {
+      closeCvModal();
+      return;
+    }
+    if (e.key === "Tab") {
+      const focusables = [cvModalDownload, cvModalOpen, cvModalClose].filter(
+        (el) => el && !el.hidden
       );
       if (focusables.length === 0) return;
       const first = focusables[0];

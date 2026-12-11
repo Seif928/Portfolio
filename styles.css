@@ -3599,6 +3599,84 @@ button {
 }
 
 /* ==========================================================================
+   CV Preview & Download Modal
+   ========================================================================== */
+.cv-modal-dialog {
+  max-width: 64rem;
+  height: calc(100dvh - 1.5rem);
+}
+
+.cv-modal-header {
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cv-modal-actions {
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cv-modal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 2.5rem;
+  padding: 0 0.95rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cv-modal-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.cv-modal-btn--primary {
+  background-color: var(--primary, #2563eb);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.cv-modal-btn--primary:hover {
+  background-color: var(--primary-hover, #1d4ed8);
+}
+
+.cv-modal-stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: #161b24;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+}
+
+.cv-modal-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background-color: #ffffff;
+}
+
+@media (max-width: 639px) {
+  .cv-modal-btn span {
+    font-size: 0.75rem;
+  }
+
+  .cv-modal-btn {
+    height: 2.25rem;
+    padding: 0 0.75rem;
+  }
+}
+
+/* ==========================================================================
    Accessible Focus Rings & Editorial Motion
    ========================================================================== */
 a:focus-visible,
