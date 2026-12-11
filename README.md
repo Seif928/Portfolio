@@ -67,7 +67,7 @@ Personal software engineering portfolio of **Seif Mohamed Abdelrady** — a Soft
 ## Contact
 
 - **Live Portfolio:** [seif-mohamed-portfolio-sigma.vercel.app](https://seif-mohamed-portfolio-sigma.vercel.app/)
-- **LinkedIn:** [Seif Mohamed Abdelrady](https://www.linkedin.com/in/seif-m-1b8766309/)
+- **LinkedIn:** [Seif Mohamed Abdelrady](https://www.linkedin.com/in/seif-mohamed-dev/)
 - **GitHub:** [github.com/Seif928](https://github.com/Seif928)
 - **Email:** [popccc12345@gmail.com](mailto:popccc12345@gmail.com)
 - **Phone / WhatsApp:** +20 115 398 6004

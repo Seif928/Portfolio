@@ -34,7 +34,7 @@ const portfolioData = {
     cvUrl: "assets/docs/Seif_Abdelrady_CV.pdf",
     links: {
       github: "https://github.com/Seif928",
-      linkedin: "https://www.linkedin.com/in/seif-m-1b8766309/"
+      linkedin: "https://www.linkedin.com/in/seif-mohamed-dev/"
     },
 
     about: {
