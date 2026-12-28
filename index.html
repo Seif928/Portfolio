@@ -415,6 +415,22 @@
       },
       {
         num: "03",
+        isMobile: false,
+        tag: "3D EDTECH PLATFORM • LIVE",
+        title: "Medora — 3D Medical Study Platform",
+        desc: "A bilingual (Arabic RTL / English) 3D medical study platform built for medical students, featuring an interactive 3D anatomy atlas, virtual patient clinical cases, spaced-repetition flashcards, Q-bank, and light/dark themes.",
+        tech: ["Next.js", "React", "TypeScript", "3D Web"],
+        demoUrl: "https://medora-egypt.vercel.app/",
+        githubUrl: "",
+        gradient: "from-amber-500/15 via-teal-500/10 to-indigo-500/15",
+        accentColor: "text-amber-400",
+        btnGrad: "from-amber-400 to-teal-400",
+        images: [
+          { src: "assets/projects/medora/home.png", label: "3D Platform" }
+        ]
+      },
+      {
+        num: "04",
         isMobile: true,
         tag: "FLUTTER MOBILE APP",
         title: "Tawsela",
@@ -432,7 +448,7 @@
         ]
       },
       {
-        num: "04",
+        num: "05",
         isMobile: true,
         tag: "FLUTTER + AI ASSISTANT",
         title: "Verve Store",
@@ -450,7 +466,7 @@
         ]
       },
       {
-        num: "05",
+        num: "06",
         isMobile: true,
         tag: "FLUTTER NEWS READER",
         title: "News App",
@@ -500,7 +516,7 @@
                 <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/70"></span>
               </div>
               <div style="background: var(--bg-pill); color: var(--text-soft);" class="px-3 py-0.5 rounded-md text-[11px] font-mono truncate max-w-[200px]">
-                twilightperfumes.com
+                ${p.demoUrl ? new URL(p.demoUrl).hostname : 'preview'}
               </div>
               <div class="w-8"></div>
             </div>
