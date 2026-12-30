@@ -257,6 +257,30 @@ const portfolioData = {
       tags: ["Next.js", "React", "TypeScript", "Supabase"]
     },
     {
+      title: "Medora · 3D Medical Study Platform",
+      featured: true,
+      featuredLabel: "Featured 3D Platform",
+      category: "web",
+      description:
+        "A bilingual (Arabic RTL / English) 3D medical study platform built for medical students, featuring an interactive 3D anatomy atlas, virtual patient clinical cases, and spaced-repetition study tools.",
+      highlights: [
+        "Interactive 3D anatomy atlas for rotating models and isolating structures",
+        "Virtual patient clinical cases with diagnostic questioning and clinical notes",
+        "Bilingual Arabic RTL & English interface with light and dark themes"
+      ],
+      screenshots: [
+        {
+          src: "assets/projects/medora/home.png",
+          label: "Homepage · 3D Platform",
+          alt: "Medora 3D Medical Study Platform interactive homepage"
+        }
+      ],
+      urls: {
+        live: "https://medora-egypt.vercel.app/"
+      },
+      tags: ["Next.js", "React", "TypeScript", "3D Web"]
+    },
+    {
       title: "Tawsela · توصيلة",
       category: "flutter",
       description:
