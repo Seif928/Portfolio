@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth" data-theme="dark">
+<html lang="en" class="scroll-smooth" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Seif Mohamed Abdelrady — Software Engineer</title>
+  <title>Seif Mohamed Abdelrady — Software Engineer | Flutter &amp; Next.js</title>
   <meta name="description"
-    content="Portfolio of Seif Mohamed Abdelrady — Software Engineer and Computer Science graduate based in Giza, Egypt. Building Flutter mobile applications, Next.js web platforms, and AI-accelerated software." />
+    content="Portfolio of Seif Mohamed Abdelrady — Software Engineer specializing in Flutter mobile apps, Next.js full-stack web platforms, bug fixing, and bilingual (EN/AR) products." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://seif-mohamed-portfolio-sigma.vercel.app/" />
   <meta property="og:type" content="website" />
@@ -13,382 +13,347 @@
   <meta property="og:site_name" content="Seif Mohamed Abdelrady" />
   <meta property="og:title" content="Seif Mohamed Abdelrady — Software Engineer" />
   <meta property="og:description"
-    content="Software Engineer specializing in Flutter mobile applications, full-stack web development, and AI-accelerated delivery. Based in Giza, Egypt." />
+    content="Flutter mobile apps, Next.js full-stack web platforms, bug fixing, and bilingual EN/AR products." />
   <meta property="og:image" content="https://seif-mohamed-portfolio-sigma.vercel.app/assets/images/og-preview.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Seif Mohamed Abdelrady — Software Engineer Portfolio" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Seif Mohamed Abdelrady — Software Engineer" />
-  <meta name="twitter:description"
-    content="Software Engineer specializing in Flutter mobile applications, full-stack web development, and AI-accelerated delivery." />
-  <meta name="twitter:image" content="https://seif-mohamed-portfolio-sigma.vercel.app/assets/images/og-preview.jpg" />
-  <meta name="theme-color" content="#0b0f19" />
+  <meta name="theme-color" content="#f8fafc" />
   <link rel="preload" as="image" type="image/webp" href="assets/images/seif-headshot-760.webp" fetchpriority="high" />
   <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f19'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='26' font-weight='700' fill='%235eead4'%3ESM%3C/text%3E%3C/svg%3E" />
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='26' font-weight='700' fill='%23ffffff'%3ESM%3C/text%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Seif Mohamed Abdelrady",
-      "jobTitle": "Software Engineer",
-      "url": "https://seif-mohamed-portfolio-sigma.vercel.app/",
-      "image": "https://seif-mohamed-portfolio-sigma.vercel.app/assets/images/seif-headshot.png",
-      "sameAs": [
-        "https://github.com/Seif928",
-        "https://www.linkedin.com/in/seif-mohamed-dev/"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Giza",
-        "addressCountry": "EG"
-      }
-    }
-  </script>
   <style>
-    :root, [data-theme="dark"] {
-      --bg-page: #0b0f19;
-      --bg-nav: rgba(15, 23, 42, 0.72);
-      --bg-surface: rgba(255, 255, 255, 0.035);
-      --bg-frame: #0e1422;
-      --bg-pill: rgba(255, 255, 255, 0.05);
-      --border-subtle: rgba(255, 255, 255, 0.10);
-      --text-main: #f1f5f9;
+    :root, [data-theme="light"] {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-nav: rgba(248, 250, 252, 0.88);
+      --border-color: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-soft: #64748b;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --accent-text: #1d4ed8;
+      --btn-bg: #0f172a;
+      --btn-text: #ffffff;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #0b0f17;
+      --bg-surface: #111827;
+      --bg-subtle: #1e293b;
+      --bg-nav: rgba(11, 15, 23, 0.88);
+      --border-color: #1f2937;
+      --border-strong: #334155;
+      --text-main: #f8fafc;
       --text-muted: #cbd5e1;
       --text-soft: #94a3b8;
-      --accent-text: #5eead4;
-      --hero-grad: linear-gradient(110deg, #e2e8f0 0%, #5eead4 30%, #93c5fd 60%, #c4b5fd 85%, #e2e8f0 100%);
-      --btn-primary-bg: #ffffff;
-      --btn-primary-text: #090d16;
-      --orb-1: rgba(20, 184, 166, 0.12);
-      --orb-2: rgba(99, 102, 241, 0.13);
-      --orb-3: rgba(139, 92, 246, 0.11);
-    }
-
-    [data-theme="slate"] {
-      --bg-page: #182235;
-      --bg-nav: rgba(24, 34, 53, 0.78);
-      --bg-surface: rgba(255, 255, 255, 0.06);
-      --bg-frame: #1e2b42;
-      --bg-pill: rgba(255, 255, 255, 0.08);
-      --border-subtle: rgba(255, 255, 255, 0.14);
-      --text-main: #f8fafc;
-      --text-muted: #dbeafe;
-      --text-soft: #cbd5e1;
-      --accent-text: #67e8f9;
-      --hero-grad: linear-gradient(110deg, #f8fafc 0%, #67e8f9 30%, #93c5fd 60%, #ddd6fe 85%, #f8fafc 100%);
-      --btn-primary-bg: #f8fafc;
-      --btn-primary-text: #0f172a;
-      --orb-1: rgba(45, 212, 191, 0.16);
-      --orb-2: rgba(56, 189, 248, 0.16);
-      --orb-3: rgba(167, 139, 250, 0.15);
-    }
-
-    [data-theme="light"] {
-      --bg-page: #f3f6fb;
-      --bg-nav: rgba(255, 255, 255, 0.82);
-      --bg-surface: rgba(255, 255, 255, 0.78);
-      --bg-frame: #ffffff;
-      --bg-pill: rgba(15, 23, 42, 0.05);
-      --border-subtle: rgba(15, 23, 42, 0.10);
-      --text-main: #0f172a;
-      --text-muted: #334155;
-      --text-soft: #64748b;
-      --accent-text: #0d9488;
-      --hero-grad: linear-gradient(110deg, #0f172a 0%, #0d9488 30%, #2563eb 60%, #7c3aed 85%, #0f172a 100%);
-      --btn-primary-bg: #0f172a;
-      --btn-primary-text: #ffffff;
-      --orb-1: rgba(45, 212, 191, 0.22);
-      --orb-2: rgba(96, 165, 250, 0.22);
-      --orb-3: rgba(167, 139, 250, 0.20);
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --accent-text: #60a5fa;
+      --btn-bg: #f8fafc;
+      --btn-text: #0f172a;
     }
 
     body {
       background-color: var(--bg-page);
       color: var(--text-main);
-      transition: background-color 0.4s ease, color 0.35s ease;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    @keyframes auroraDrift {
-      0%, 100% { transform: translate(0, 0) scale(1); }
-      33% { transform: translate(40px, -30px) scale(1.08); }
-      66% { transform: translate(-30px, 25px) scale(0.95); }
+    .card-surface {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
     }
-    @keyframes auroraDriftAlt {
-      0%, 100% { transform: translate(0, 0) scale(1); }
-      50% { transform: translate(-45px, 35px) scale(1.1); }
-    }
-    @keyframes gradientFlow {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
-    @keyframes marqueeScroll {
-      0% { transform: translateX(0%); }
-      100% { transform: translateX(-50%); }
-    }
-    @keyframes floatBadge {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
-    }
-
-    .aurora-1 { animation: auroraDrift 16s ease-in-out infinite; background: var(--orb-1); }
-    .aurora-2 { animation: auroraDriftAlt 20s ease-in-out infinite; background: var(--orb-2); }
-    .aurora-3 { animation: auroraDrift 24s ease-in-out infinite reverse; background: var(--orb-3); }
-
-    .text-gradient-flow {
-      background: var(--hero-grad);
-      background-size: 220% auto;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: gradientFlow 7s ease infinite;
-    }
-
-    .marquee-track {
-      display: flex;
-      width: max-content;
-      animation: marqueeScroll 28s linear infinite;
-    }
-    .marquee-track:hover {
-      animation-play-state: paused;
-    }
-
-    .float-badge {
-      animation: floatBadge 4s ease-in-out infinite;
+    .card-surface:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px -12px rgba(15, 23, 42, 0.12);
     }
 
     .reveal {
       opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(14px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
     }
     .reveal.visible {
       opacity: 1;
       transform: translateY(0);
     }
-
-    .studio-frame {
-      position: relative;
-      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.45s ease;
-    }
-    .studio-frame:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 24px 60px -15px rgba(56, 189, 248, 0.18);
-    }
-    .studio-frame .frame-img {
-      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
-    }
-    .studio-frame:hover .frame-img {
-      transform: scale(1.03);
-    }
   </style>
 </head>
-<body class="antialiased selection:bg-teal-400/30 overflow-x-hidden">
+<body class="antialiased selection:bg-blue-500/20">
 
-  <!-- Soft Ambient Mesh Gradient Background -->
-  <div class="pointer-events-none fixed inset-0 overflow-hidden z-0">
-    <div class="aurora-1 absolute -top-40 -left-32 w-[520px] h-[520px] rounded-full blur-[120px]"></div>
-    <div class="aurora-2 absolute top-1/3 -right-40 w-[560px] h-[560px] rounded-full blur-[130px]"></div>
-    <div class="aurora-3 absolute -bottom-40 left-1/4 w-[500px] h-[500px] rounded-full blur-[130px]"></div>
-  </div>
-
-  <!-- Floating Glass Navbar -->
-  <header class="sticky top-4 z-40 px-4 sm:px-8">
-    <nav style="background: var(--bg-nav); border-color: var(--border-subtle);" class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3 px-5 py-3 rounded-2xl backdrop-blur-xl border shadow-lg transition-colors">
-      <a href="#top" class="flex items-center gap-2.5 group">
-        <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-teal-400 via-sky-400 to-violet-400 p-[1px]">
-          <div style="background: var(--bg-page); color: var(--text-main);" class="w-full h-full rounded-[11px] flex items-center justify-center text-xs font-bold">SM</div>
+  <!-- Clean Sticky Header -->
+  <header style="background: var(--bg-nav); border-color: var(--border-color);" class="sticky top-0 z-40 border-b backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span style="background: var(--btn-bg); color: var(--btn-text);" class="w-8 h-8 rounded-lg flex items-center justify-center text-xs font-bold">SM</span>
+        <div class="leading-tight">
+          <div style="color: var(--text-main);" class="text-sm font-bold tracking-tight">Seif Mohamed</div>
+          <div style="color: var(--text-soft);" class="text-[11px]">Software Engineer</div>
         </div>
-        <span style="color: var(--text-main);" class="text-sm font-semibold tracking-tight">Seif Mohamed</span>
       </a>
 
-      <div style="color: var(--text-muted);" class="hidden md:flex items-center gap-6 text-xs font-medium">
-        <a href="#work" class="hover:opacity-75 transition">Selected Work</a>
-        <a href="#studio" class="hover:opacity-75 transition">Approach &amp; AI</a>
-        <a href="#contact" class="hover:opacity-75 transition">Contact</a>
-      </div>
+      <nav style="color: var(--text-muted);" class="hidden md:flex items-center gap-6 text-xs font-medium">
+        <a href="#services" class="hover:opacity-70 transition">Services</a>
+        <a href="#projects" class="hover:opacity-70 transition">Projects</a>
+        <a href="#stack" class="hover:opacity-70 transition">Tech Stack</a>
+        <a href="#contact" class="hover:opacity-70 transition">Contact</a>
+      </nav>
 
-      <div class="flex items-center gap-2">
-        <!-- 3-Theme Switcher -->
-        <div style="background: var(--bg-pill); border-color: var(--border-subtle);" class="flex items-center gap-1 p-1 rounded-xl border text-xs">
-          <button data-set-theme="dark" class="theme-btn px-2.5 py-1 rounded-lg font-medium cursor-pointer transition">Dark</button>
-          <button data-set-theme="slate" class="theme-btn px-2.5 py-1 rounded-lg font-medium cursor-pointer transition">Soft Blue</button>
-          <button data-set-theme="light" class="theme-btn px-2.5 py-1 rounded-lg font-medium cursor-pointer transition">Light</button>
-        </div>
-
-        <a href="#contact" class="hidden sm:inline-block px-4 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-teal-400 via-sky-400 to-violet-400 text-slate-950 hover:opacity-95 transition shadow-md">
+      <div class="flex items-center gap-2.5">
+        <button id="theme-toggle" style="background: var(--bg-subtle); border-color: var(--border-color); color: var(--text-main);" class="px-3 py-1.5 rounded-lg border text-xs font-medium cursor-pointer hover:opacity-80 transition">
+          Dark Mode
+        </button>
+        <a href="assets/docs/Seif_Abdelrady_CV.pdf" target="_blank" style="border-color: var(--border-color); color: var(--text-main);" class="hidden sm:inline-block px-3 py-1.5 rounded-lg border text-xs font-medium hover:opacity-75 transition">
+          CV ↗
+        </a>
+        <a href="#contact" style="background: var(--btn-bg); color: var(--btn-text);" class="px-4 py-1.5 rounded-lg text-xs font-semibold hover:opacity-90 transition">
           Hire Me
         </a>
       </div>
-    </nav>
+    </div>
   </header>
 
-  <main id="top" class="relative z-10">
+  <main id="top">
 
-    <!-- Luxury Studio Hero with Real Personal Photo -->
-    <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-16 sm:pt-20 sm:pb-24">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        <!-- Left Copy -->
-        <div class="lg:col-span-7">
-          <div style="background: var(--bg-surface); border-color: var(--border-subtle); color: var(--accent-text);" class="float-badge inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border backdrop-blur-md text-xs font-medium mb-6">
-            <span class="relative flex h-2 w-2">
-              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
-              <span class="relative inline-flex rounded-full h-2 w-2 bg-teal-400"></span>
-            </span>
-            Available for Freelance &amp; Software Engineering Roles
+    <!-- Executive Hero Section -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-12 sm:pt-16 sm:pb-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-8 space-y-5">
+          <div style="background: var(--accent-soft); color: var(--accent-text);" class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Available for Freelance &amp; Contract Projects · Cairo, Egypt
           </div>
 
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12]">
-            <span class="text-gradient-flow">Designing &amp; engineering</span><br />
-            <span style="color: var(--text-main);">digital products that scale.</span>
+          <h1 style="color: var(--text-main);" class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.15]">
+            I build reliable <span style="color: var(--accent-text);">Flutter apps</span> &amp; <span style="color: var(--accent-text);">Next.js platforms</span> — built for production.
           </h1>
 
-          <p style="color: var(--text-muted);" class="text-base sm:text-lg mt-6 max-w-2xl leading-relaxed">
-            I'm <strong style="color: var(--text-main);" class="font-semibold">Seif Mohamed Abdelrady</strong> — a Software Engineer building high-craft Flutter Mobile apps, Full-Stack Web platforms, and AI systems, accelerated by modern AI-assisted engineering workflows.
+          <p style="color: var(--text-muted);" class="text-base sm:text-lg max-w-2xl leading-relaxed">
+            Software Engineer &amp; CS/AI graduate helping founders and businesses launch cross-platform mobile apps, full-stack web stores, and clean bug fixes — combining solid architecture with AI-accelerated delivery and automated testing.
           </p>
 
-          <div class="flex flex-wrap items-center gap-3.5 mt-8">
-            <a href="#work" style="background: var(--btn-primary-bg); color: var(--btn-primary-text);" class="px-6 py-3 rounded-2xl text-sm font-semibold hover:opacity-90 transition shadow-lg">
-              Explore Selected Work ↓
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#projects" style="background: var(--btn-bg); color: var(--btn-text);" class="px-5 py-2.5 rounded-xl text-sm font-semibold hover:opacity-90 transition">
+              View Shipped Projects ↓
             </a>
-            <a href="assets/docs/Seif_Abdelrady_CV.pdf" target="_blank" style="background: var(--bg-pill); border-color: var(--border-subtle); color: var(--text-main);" class="px-5 py-3 rounded-2xl text-sm font-semibold border hover:opacity-80 transition">
-              Download CV ↗
+            <a href="#contact" style="background: var(--bg-surface); border-color: var(--border-strong); color: var(--text-main);" class="px-5 py-2.5 rounded-xl border text-sm font-semibold hover:opacity-80 transition">
+              Contact &amp; Availability
             </a>
-            <a href="https://www.linkedin.com/in/seif-mohamed-dev/" target="_blank" rel="noreferrer" style="background: var(--bg-pill); border-color: var(--border-subtle); color: var(--text-main);" class="px-5 py-3 rounded-2xl text-sm font-semibold border hover:opacity-80 transition">
-              LinkedIn ↗
-            </a>
-            <a href="https://github.com/Seif928" target="_blank" rel="noreferrer" style="background: var(--bg-pill); border-color: var(--border-subtle); color: var(--text-main);" class="px-5 py-3 rounded-2xl text-sm font-semibold border hover:opacity-80 transition">
+            <a href="https://github.com/Seif928" target="_blank" rel="noreferrer" style="color: var(--text-muted);" class="px-3 py-2 text-sm font-medium hover:underline">
               GitHub ↗
             </a>
+            <a href="https://www.linkedin.com/in/seif-mohamed-dev/" target="_blank" rel="noreferrer" style="color: var(--text-muted);" class="px-3 py-2 text-sm font-medium hover:underline">
+              LinkedIn ↗
+            </a>
+          </div>
+
+          <!-- Key Proof Metrics Bar -->
+          <div style="border-color: var(--border-color);" class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 mt-4 border-t">
+            <div>
+              <div style="color: var(--text-main);" class="text-xl font-bold">6+</div>
+              <div style="color: var(--text-soft);" class="text-xs">Live Shipped Apps</div>
+            </div>
+            <div>
+              <div style="color: var(--text-main);" class="text-xl font-bold">1,170+</div>
+              <div style="color: var(--text-soft);" class="text-xs">Automated Tests (FIXO)</div>
+            </div>
+            <div>
+              <div style="color: var(--text-main);" class="text-xl font-bold">EN / AR</div>
+              <div style="color: var(--text-soft);" class="text-xs">Native RTL &amp; LTR</div>
+            </div>
+            <div>
+              <div style="color: var(--text-main);" class="text-xl font-bold">Full-Stack</div>
+              <div style="color: var(--text-soft);" class="text-xs">Mobile, Web &amp; APIs</div>
+            </div>
           </div>
         </div>
 
-        <!-- Right Real Portrait Frame -->
-        <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <div class="studio-frame relative w-full max-w-[340px] rounded-3xl p-3 bg-gradient-to-br from-teal-400/25 via-sky-400/20 to-violet-400/25 border border-white/15 shadow-2xl">
-            <div style="background: var(--bg-frame); border-color: var(--border-subtle);" class="relative rounded-2xl overflow-hidden border aspect-[4/5]">
-              <img src="assets/images/seif-headshot-760.webp" alt="Seif Mohamed Abdelrady" class="frame-img w-full h-full object-cover object-top" />
-              <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent">
-                <div class="text-sm font-bold text-white">Seif Mohamed Abdelrady</div>
-                <div class="text-xs text-teal-300">Software Engineer · Giza, Egypt</div>
+        <!-- Clean Portrait Card -->
+        <div class="lg:col-span-4 flex justify-center lg:justify-end">
+          <div class="card-surface rounded-2xl p-3 w-full max-w-[300px]">
+            <div style="background: var(--bg-subtle);" class="rounded-xl overflow-hidden aspect-[4/5]">
+              <img src="assets/images/seif-headshot-760.webp" alt="Seif Mohamed Abdelrady" class="w-full h-full object-cover object-top" />
+            </div>
+            <div class="pt-3 px-1 flex items-center justify-between">
+              <div>
+                <div style="color: var(--text-main);" class="text-sm font-bold">Seif Mohamed Abdelrady</div>
+                <div style="color: var(--text-soft);" class="text-xs">Flutter · Next.js · NestJS</div>
               </div>
+              <span style="background: var(--accent-soft); color: var(--accent-text);" class="text-[11px] font-semibold px-2 py-0.5 rounded-md">Verified</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Smooth Tech Ribbon -->
-    <div style="border-color: var(--border-subtle); background: var(--bg-surface);" class="border-y py-4 overflow-hidden">
-      <div class="marquee-track">
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">Flutter &amp; Dart</span>
-        <span class="text-teal-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">Next.js &amp; React</span>
-        <span class="text-sky-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">NestJS &amp; TypeScript</span>
-        <span class="text-violet-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">PostgreSQL &amp; Prisma</span>
-        <span class="text-teal-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">Python &amp; Machine Learning</span>
-        <span class="text-sky-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">AI-Assisted Delivery</span>
-        <span class="text-violet-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">Flutter &amp; Dart</span>
-        <span class="text-teal-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">Next.js &amp; React</span>
-        <span class="text-sky-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">NestJS &amp; TypeScript</span>
-        <span class="text-violet-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">PostgreSQL &amp; Prisma</span>
-        <span class="text-teal-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">Python &amp; Machine Learning</span>
-        <span class="text-sky-400">•</span>
-        <span style="color: var(--text-soft);" class="px-5 text-xs font-medium tracking-widest uppercase">AI-Assisted Delivery</span>
-      </div>
-    </div>
-
-    <!-- Large Studio Project Showcases -->
-    <section id="work" class="max-w-6xl mx-auto px-5 sm:px-8 py-20 space-y-24">
-
-      <div style="border-color: var(--border-subtle);" class="reveal flex flex-wrap items-end justify-between gap-4 border-b pb-6">
-        <div>
-          <span style="color: var(--accent-text);" class="text-xs font-semibold uppercase tracking-widest">Selected Case Studies</span>
-          <h2 style="color: var(--text-main);" class="text-3xl sm:text-4xl font-bold mt-2">Featured Projects</h2>
+    <!-- Services Section (Clear for Business Owners & Upwork Clients) -->
+    <section id="services" style="border-color: var(--border-color); background: var(--bg-subtle);" class="border-y py-14">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="reveal mb-8">
+          <div style="color: var(--accent-text);" class="text-xs font-bold uppercase tracking-wider">Services</div>
+          <h2 style="color: var(--text-main);" class="text-2xl sm:text-3xl font-bold mt-1">How I Can Help Your Project</h2>
         </div>
-        <p style="color: var(--text-soft);" class="text-sm max-w-md">
-          Real screenshots from every application with direct links to live Vercel deployments and GitHub repositories.
-        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="reveal card-surface rounded-xl p-5 space-y-2">
+            <div style="background: var(--accent-soft); color: var(--accent-text);" class="w-9 h-9 rounded-lg flex items-center justify-center text-sm font-bold">01</div>
+            <h3 style="color: var(--text-main);" class="text-sm font-bold">Flutter Mobile Apps</h3>
+            <p style="color: var(--text-muted);" class="text-xs leading-relaxed">
+              Cross-platform iOS &amp; Android apps with Clean Architecture, BLoC/Riverpod, Firebase, maps, and store-ready builds.
+            </p>
+          </div>
+
+          <div class="reveal card-surface rounded-xl p-5 space-y-2">
+            <div style="background: var(--accent-soft); color: var(--accent-text);" class="w-9 h-9 rounded-lg flex items-center justify-center text-sm font-bold">02</div>
+            <h3 style="color: var(--text-main);" class="text-sm font-bold">Next.js &amp; Full-Stack Web</h3>
+            <p style="color: var(--text-muted);" class="text-xs leading-relaxed">
+              Fast storefronts, SaaS dashboards, and REST APIs using Next.js, React, TypeScript, NestJS, PostgreSQL &amp; Supabase.
+            </p>
+          </div>
+
+          <div class="reveal card-surface rounded-xl p-5 space-y-2">
+            <div style="background: var(--accent-soft); color: var(--accent-text);" class="w-9 h-9 rounded-lg flex items-center justify-center text-sm font-bold">03</div>
+            <h3 style="color: var(--text-main);" class="text-sm font-bold">Bug Fixes &amp; Code Audits</h3>
+            <p style="color: var(--text-muted);" class="text-xs leading-relaxed">
+              Debugging existing Flutter/Next.js apps, reviewing AI-written codebases, security checks, and adding automated tests.
+            </p>
+          </div>
+
+          <div class="reveal card-surface rounded-xl p-5 space-y-2">
+            <div style="background: var(--accent-soft); color: var(--accent-text);" class="w-9 h-9 rounded-lg flex items-center justify-center text-sm font-bold">04</div>
+            <h3 style="color: var(--text-main);" class="text-sm font-bold">Bilingual EN / AR (RTL)</h3>
+            <p style="color: var(--text-muted);" class="text-xs leading-relaxed">
+              Native Arabic RTL &amp; English LTR interfaces, localized e-commerce checkouts, and clean multi-theme design.
+            </p>
+          </div>
+        </div>
       </div>
-
-      <div id="projects-container" class="space-y-24"></div>
-
     </section>
 
-    <!-- Studio Approach & AI Workflow -->
-    <section id="studio" class="max-w-6xl mx-auto px-5 sm:px-8 py-14">
-      <div style="background: var(--bg-surface); border-color: var(--border-subtle);" class="reveal rounded-3xl border backdrop-blur-xl p-8 sm:p-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-        <div class="md:col-span-6 space-y-3">
-          <span style="color: var(--accent-text);" class="text-xs font-semibold uppercase tracking-widest">How I Work</span>
-          <h2 style="color: var(--text-main);" class="text-2xl sm:text-3xl font-bold">Freelance Craft × AI Velocity</h2>
+    <!-- Filterable Projects Grid (Fast, Scannable, Business-Ready) -->
+    <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div class="reveal flex flex-wrap items-end justify-between gap-4 mb-8">
+        <div>
+          <div style="color: var(--accent-text);" class="text-xs font-bold uppercase tracking-wider">Portfolio</div>
+          <h2 style="color: var(--text-main);" class="text-2xl sm:text-3xl font-bold mt-1">Shipped Applications &amp; Client Work</h2>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="flex flex-wrap gap-2" id="filter-bar">
+          <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition">All (6)</button>
+          <button data-filter="mobile" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition">Mobile Apps</button>
+          <button data-filter="web" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition">Web &amp; Platforms</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- Engineering Stack & Delivery Workflow -->
+    <section id="stack" style="border-color: var(--border-color); background: var(--bg-subtle);" class="border-y py-14">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 space-y-3 reveal">
+          <div style="color: var(--accent-text);" class="text-xs font-bold uppercase tracking-wider">Engineering Stack</div>
+          <h2 style="color: var(--text-main);" class="text-2xl font-bold">Tools &amp; Delivery Standards</h2>
           <p style="color: var(--text-muted);" class="text-sm leading-relaxed">
-            I combine solid Computer Science fundamentals with AI-assisted development workflows — allowing me to prototype faster, write comprehensive test suites, and deliver polished client-ready software on schedule.
+            Every project is built with clean architecture, version control, automated testing where critical, and transparent communication from kickoff to deployment.
           </p>
         </div>
-        <div class="md:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div style="background: var(--bg-surface); border-color: var(--border-subtle);" class="p-5 rounded-2xl border">
-            <div style="color: var(--accent-text);" class="text-lg font-bold">End-to-End</div>
-            <div style="color: var(--text-muted);" class="text-xs mt-1">From architecture &amp; UI to backend APIs and live Vercel deployment.</div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal">
+          <div class="card-surface rounded-xl p-4">
+            <div style="color: var(--text-main);" class="text-xs font-bold uppercase tracking-wider mb-2">Mobile</div>
+            <div style="color: var(--text-muted);" class="text-xs leading-relaxed">Flutter, Dart, BLoC / Cubit, Riverpod, Clean Architecture, Firebase, Push Notifications, Maps</div>
           </div>
-          <div style="background: var(--bg-surface); border-color: var(--border-subtle);" class="p-5 rounded-2xl border">
-            <div class="text-lg font-bold text-violet-400">AI-Accelerated</div>
-            <div style="color: var(--text-muted);" class="text-xs mt-1">Faster delivery cycles with higher code quality and automated testing.</div>
+          <div class="card-surface rounded-xl p-4">
+            <div style="color: var(--text-main);" class="text-xs font-bold uppercase tracking-wider mb-2">Web &amp; Backend</div>
+            <div style="color: var(--text-muted);" class="text-xs leading-relaxed">Next.js, React, TypeScript, NestJS, Django, REST APIs, Tailwind CSS</div>
+          </div>
+          <div class="card-surface rounded-xl p-4">
+            <div style="color: var(--text-main);" class="text-xs font-bold uppercase tracking-wider mb-2">Data &amp; Cloud</div>
+            <div style="color: var(--text-muted);" class="text-xs leading-relaxed">PostgreSQL, Prisma, Supabase, Firebase Firestore, Vercel, GitHub Actions CI</div>
+          </div>
+          <div class="card-surface rounded-xl p-4">
+            <div style="color: var(--text-main);" class="text-xs font-bold uppercase tracking-wider mb-2">Quality &amp; AI Workflow</div>
+            <div style="color: var(--text-muted);" class="text-xs leading-relaxed">Automated Unit/API Tests, Code Audits, AI-Accelerated Prototyping, Bilingual RTL/LTR QA</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Footer -->
-    <footer id="contact" class="max-w-6xl mx-auto px-5 sm:px-8 pt-8 pb-20">
-      <div style="border-color: var(--border-subtle);" class="reveal text-center rounded-3xl p-10 sm:p-14 bg-gradient-to-br from-teal-500/15 via-sky-500/10 to-violet-500/15 border">
-        <h2 style="color: var(--text-main);" class="text-2xl sm:text-4xl font-bold">Have a project in mind?</h2>
-        <p style="color: var(--text-muted);" class="text-sm mt-3 max-w-lg mx-auto">
-          Reach out directly via phone, email, or social links — let's build something fast and memorable.
-        </p>
-        <div class="flex flex-wrap justify-center gap-3 mt-7">
-          <a href="tel:+201153986004" style="background: var(--btn-primary-bg); color: var(--btn-primary-text);" class="px-6 py-3 rounded-2xl text-sm font-bold hover:opacity-90 transition shadow-md">
+    <!-- Direct Contact Section -->
+    <footer id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div class="card-surface rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-xl">
+          <div style="color: var(--accent-text);" class="text-xs font-bold uppercase tracking-wider">Get in Touch</div>
+          <h2 style="color: var(--text-main);" class="text-2xl sm:text-3xl font-bold">Ready to start your project?</h2>
+          <p style="color: var(--text-muted);" class="text-sm">
+            Reach out directly via phone, email, or LinkedIn — I respond quickly with a clear scope and timeline.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <a href="tel:+201153986004" style="background: var(--btn-bg); color: var(--btn-text);" class="px-5 py-2.5 rounded-xl text-xs font-bold hover:opacity-90 transition">
             📞 +201153986004
           </a>
-          <a href="mailto:popccc12345@gmail.com" style="background: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);" class="px-6 py-3 rounded-2xl border text-sm font-semibold hover:opacity-80 transition">
+          <a href="mailto:popccc12345@gmail.com" style="background: var(--bg-subtle); border-color: var(--border-color); color: var(--text-main);" class="px-5 py-2.5 rounded-xl border text-xs font-semibold hover:opacity-80 transition">
             ✉️ popccc12345@gmail.com
           </a>
-          <a href="https://www.linkedin.com/in/seif-mohamed-dev/" target="_blank" rel="noreferrer" style="background: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);" class="px-5 py-3 rounded-2xl border text-sm font-semibold hover:opacity-80 transition">
+          <a href="https://www.linkedin.com/in/seif-mohamed-dev/" target="_blank" rel="noreferrer" style="background: var(--bg-subtle); border-color: var(--border-color); color: var(--text-main);" class="px-4 py-2.5 rounded-xl border text-xs font-semibold hover:opacity-80 transition">
             LinkedIn ↗
           </a>
-          <a href="https://github.com/Seif928" target="_blank" rel="noreferrer" style="background: var(--bg-surface); border-color: var(--border-subtle); color: var(--text-main);" class="px-5 py-3 rounded-2xl border text-sm font-semibold hover:opacity-80 transition">
+          <a href="https://github.com/Seif928" target="_blank" rel="noreferrer" style="background: var(--bg-subtle); border-color: var(--border-color); color: var(--text-main);" class="px-4 py-2.5 rounded-xl border text-xs font-semibold hover:opacity-80 transition">
             GitHub ↗
           </a>
         </div>
+      </div>
+
+      <div style="color: var(--text-soft);" class="text-xs text-center mt-8">
+        © Seif Mohamed Abdelrady — Software Engineer · Giza, Egypt
       </div>
     </footer>
 
   </main>
 
+  <!-- Interactive Screenshot Gallery Modal -->
+  <div id="gallery-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div style="background: var(--bg-surface); border-color: var(--border-color);" class="w-full max-w-3xl rounded-2xl border overflow-hidden shadow-2xl">
+      <div style="border-color: var(--border-color);" class="flex items-center justify-between px-5 py-3.5 border-b">
+        <div>
+          <h3 id="modal-title" style="color: var(--text-main);" class="text-sm font-bold"></h3>
+          <p id="modal-sub" style="color: var(--text-soft);" class="text-xs"></p>
+        </div>
+        <button onclick="closeModal()" style="background: var(--bg-subtle); color: var(--text-main);" class="px-3 py-1 rounded-lg text-xs font-semibold cursor-pointer hover:opacity-80">Close ✕</button>
+      </div>
+      <div style="background: var(--bg-subtle);" class="p-4 flex items-center justify-center max-h-[65vh] overflow-hidden">
+        <img id="modal-img" src="" alt="Project Screenshot" class="max-h-[58vh] w-auto rounded-xl object-contain shadow-md" />
+      </div>
+      <div style="border-color: var(--border-color);" class="px-5 py-3 border-t flex flex-wrap items-center justify-between gap-3">
+        <div id="modal-thumbs" class="flex flex-wrap gap-2"></div>
+        <div id="modal-links" class="flex items-center gap-2"></div>
+      </div>
+    </div>
+  </div>
+
   <script>
     const PROJECTS = [
       {
-        num: "01",
-        isMobile: true,
-        tag: "FEATURED FLUTTER APP",
+        id: "fixo",
+        category: "mobile",
+        badge: "Mobile & Full-Stack",
         title: "FIXO · Home Services",
-        desc: "An Egyptian home services marketplace where customers can discover services and manage bookings, with separate workspaces for professionals and administrators. Built with bilingual English & Arabic RTL support and 1,170+ automated tests.",
-        tech: ["Flutter", "NestJS", "PostgreSQL", "Riverpod"],
+        metric: "1,170+ Tests",
+        desc: "Bilingual (EN/AR) home services marketplace with booking workflows, maps, live chat, push notifications, and NestJS + PostgreSQL API.",
+        tech: ["Flutter", "Riverpod", "NestJS", "PostgreSQL"],
         demoUrl: "https://fixo-web-blue.vercel.app/",
         githubUrl: "",
-        gradient: "from-teal-500/15 via-sky-500/10 to-violet-500/15",
-        accentColor: "text-teal-400",
-        btnGrad: "from-teal-400 to-sky-400",
+        isMobile: true,
         images: [
           { src: "assets/projects/fixo/home.png", label: "Home EN" },
           { src: "assets/projects/fixo/home-ar.png", label: "Home AR" },
@@ -396,17 +361,16 @@
         ]
       },
       {
-        num: "02",
-        isMobile: false,
-        tag: "FREELANCE CLIENT • LIVE",
+        id: "twilight",
+        category: "web",
+        badge: "Live Client Store",
         title: "Twilight Perfume Store",
-        desc: "A luxury Arabic RTL e-commerce storefront serving live catalog data from Supabase, featuring filterable browsing, a persistent shopping cart, checkout flow, and real-time order tracking.",
-        tech: ["Next.js", "React", "TypeScript", "Supabase"],
+        metric: "Production",
+        desc: "Responsive Arabic RTL e-commerce storefront built for an Egyptian fragrance brand with Supabase catalog, cart, and order tracking.",
+        tech: ["Next.js", "TypeScript", "Supabase", "Vercel"],
         demoUrl: "https://twilightperfumes.com",
         githubUrl: "",
-        gradient: "from-violet-500/15 via-indigo-500/10 to-teal-500/15",
-        accentColor: "text-violet-400",
-        btnGrad: "from-violet-400 to-sky-400",
+        isMobile: false,
         images: [
           { src: "assets/projects/twilight/home.webp", label: "Home" },
           { src: "assets/projects/twilight/catalog.webp", label: "Catalog" },
@@ -414,33 +378,31 @@
         ]
       },
       {
-        num: "03",
-        isMobile: false,
-        tag: "3D EDTECH PLATFORM • LIVE",
-        title: "Medora — 3D Medical Study Platform",
-        desc: "A bilingual (Arabic RTL / English) 3D medical study platform built for medical students, featuring an interactive 3D anatomy atlas, virtual patient clinical cases, spaced-repetition flashcards, Q-bank, and light/dark themes.",
+        id: "medora",
+        category: "web",
+        badge: "3D EdTech Platform",
+        title: "Medora — 3D Medical Study",
+        metric: "Bilingual AR/EN",
+        desc: "Interactive 3D medical study platform featuring 3D anatomy models, virtual patient clinical cases, Q-bank, and spaced-repetition flashcards.",
         tech: ["Next.js", "React", "TypeScript", "3D Web"],
         demoUrl: "https://medora-egypt.vercel.app/",
         githubUrl: "",
-        gradient: "from-amber-500/15 via-teal-500/10 to-indigo-500/15",
-        accentColor: "text-amber-400",
-        btnGrad: "from-amber-400 to-teal-400",
+        isMobile: false,
         images: [
-          { src: "assets/projects/medora/home.png", label: "3D Platform" }
+          { src: "assets/projects/medora/home.png", label: "Homepage" }
         ]
       },
       {
-        num: "04",
-        isMobile: true,
-        tag: "FLUTTER MOBILE APP",
-        title: "Tawsela",
-        desc: "An Arabic ride-booking application for Egypt. Riders select pickup and destination points on an interactive map, while approved drivers accept requests and manage trips in real time.",
-        tech: ["Flutter", "Dart", "Firebase", "Arabic RTL"],
+        id: "tawsela",
+        category: "mobile",
+        badge: "Flutter Mobile",
+        title: "Tawsela · Ride Booking",
+        metric: "Live GPS Maps",
+        desc: "Arabic ride-booking app for Egypt with interactive map pickup/destination selection, route preview, and real-time driver trip management.",
+        tech: ["Flutter", "Dart", "Firebase", "Maps"],
         demoUrl: "https://tawsela-kappa.vercel.app/",
         githubUrl: "https://github.com/Seif928/Tawsela-App",
-        gradient: "from-sky-500/15 via-teal-500/10 to-indigo-500/15",
-        accentColor: "text-sky-400",
-        btnGrad: "from-sky-400 to-teal-400",
+        isMobile: true,
         images: [
           { src: "assets/projects/tawsela/rider-home.webp", label: "Rider Home" },
           { src: "assets/projects/tawsela/destination-selection.webp", label: "Route Map" },
@@ -448,17 +410,16 @@
         ]
       },
       {
-        num: "05",
-        isMobile: true,
-        tag: "FLUTTER + AI ASSISTANT",
+        id: "verve",
+        category: "mobile",
+        badge: "Flutter + AI",
         title: "Verve Store",
-        desc: "A bilingual e-commerce storefront with product browsing, a smart Verve AI shopping assistant, wishlists, cart, customer accounts, and checkout backed by Firebase.",
-        tech: ["Flutter", "Firebase", "AI Chatbot", "E-commerce"],
+        metric: "AI Assistant",
+        desc: "Bilingual e-commerce mobile app with product browsing, wishlist, cart, checkout, Firebase backend, and an integrated Verve AI shopping assistant.",
+        tech: ["Flutter", "Firebase", "AI Chatbot", "RTL/LTR"],
         demoUrl: "https://verve-store-brown.vercel.app/",
         githubUrl: "https://github.com/Seif928/E_commerce_app",
-        gradient: "from-indigo-500/15 via-violet-500/10 to-sky-500/15",
-        accentColor: "text-indigo-400",
-        btnGrad: "from-indigo-400 to-violet-400",
+        isMobile: true,
         images: [
           { src: "assets/projects/verve/home-light.png", label: "Store EN" },
           { src: "assets/projects/verve/home-ar-dark.png", label: "Store AR" },
@@ -466,17 +427,16 @@
         ]
       },
       {
-        num: "06",
-        isMobile: true,
-        tag: "FLUTTER NEWS READER",
+        id: "news",
+        category: "mobile",
+        badge: "Flutter App",
         title: "News App",
-        desc: "A bilingual news reader with categorized headlines, live article search, saved bookmarks, regional feeds, and seamless light and dark theme switching.",
-        tech: ["Flutter", "Dart", "Cubit", "Firebase"],
+        metric: "Clean Arch",
+        desc: "Bilingual news reader built with Clean Architecture & BLoC/Cubit, supporting category feeds, live search, bookmarks, and offline caching.",
+        tech: ["Flutter", "BLoC/Cubit", "Hive", "REST API"],
         demoUrl: "https://news-app-five-kappa-90.vercel.app/",
         githubUrl: "https://github.com/Seif928/news_paper_app",
-        gradient: "from-teal-500/15 via-violet-500/10 to-sky-500/15",
-        accentColor: "text-teal-400",
-        btnGrad: "from-teal-400 to-indigo-400",
+        isMobile: true,
         images: [
           { src: "assets/projects/news/home-light.png", label: "Feed Light" },
           { src: "assets/projects/news/home-dark.png", label: "Feed Dark" },
@@ -485,156 +445,146 @@
       }
     ];
 
+    let currentFilter = "all";
+
     function renderProjects() {
-      const container = document.getElementById("projects-container");
-      container.innerHTML = PROJECTS.map((p, idx) => {
-        const reversed = idx % 2 === 1;
-        const imageColOrder = reversed ? "order-1 lg:order-2" : "";
-        const textColOrder = reversed ? "order-2 lg:order-1" : "";
+      const grid = document.getElementById("projects-grid");
+      const list = currentFilter === "all" ? PROJECTS : PROJECTS.filter(p => p.category === currentFilter);
 
-        const visualStage = p.isMobile ? `
-          <div style="background: var(--bg-frame); border-color: var(--border-subtle);" class="relative rounded-2xl overflow-hidden border py-6 px-4 sm:px-6 flex items-center justify-center gap-3 sm:gap-5 min-h-[340px] sm:min-h-[380px]">
-            <button onclick="focusPhone(${idx}, 1)" class="hidden sm:block w-[115px] md:w-[130px] aspect-[9/19] rounded-[20px] border-[3px] border-slate-700/80 bg-slate-950 overflow-hidden shadow-xl opacity-75 hover:opacity-100 hover:-translate-y-1 transition duration-300 cursor-pointer shrink-0">
-              <img id="phone-${idx}-1" src="${p.images[1].src}" alt="${p.images[1].label}" class="w-full h-full object-cover object-top" />
-            </button>
-
-            <div class="relative w-[175px] sm:w-[195px] aspect-[9/19] rounded-[28px] border-[5px] border-slate-800 bg-slate-950 overflow-hidden shadow-2xl ring-1 ring-white/15 shrink-0 transition duration-300">
-              <div class="absolute top-1.5 left-1/2 -translate-x-1/2 w-14 h-3 rounded-full bg-slate-900 z-20 border border-white/5"></div>
-              <img id="proj-img-${idx}" src="${p.images[0].src}" alt="${p.title}" class="frame-img w-full h-full object-cover object-top" />
+      grid.innerHTML = list.map((p) => {
+        const preview = p.isMobile ? `
+          <div style="background: var(--bg-subtle);" class="h-48 px-4 pt-4 flex items-end justify-center gap-2.5 overflow-hidden">
+            <div class="w-24 h-40 rounded-t-2xl border-2 border-b-0 border-slate-700/60 bg-slate-900 overflow-hidden shadow-md opacity-80">
+              <img src="${p.images[1] ? p.images[1].src : p.images[0].src}" alt="${p.title}" class="w-full h-full object-cover object-top" />
             </div>
-
-            <button onclick="focusPhone(${idx}, 2)" class="hidden sm:block w-[115px] md:w-[130px] aspect-[9/19] rounded-[20px] border-[3px] border-slate-700/80 bg-slate-950 overflow-hidden shadow-xl opacity-75 hover:opacity-100 hover:-translate-y-1 transition duration-300 cursor-pointer shrink-0">
-              <img id="phone-${idx}-2" src="${p.images[2].src}" alt="${p.images[2].label}" class="w-full h-full object-cover object-top" />
-            </button>
+            <div class="w-28 h-44 rounded-t-2xl border-2 border-b-0 border-slate-800 bg-slate-950 overflow-hidden shadow-xl z-10">
+              <img src="${p.images[0].src}" alt="${p.title}" class="w-full h-full object-cover object-top" />
+            </div>
           </div>
         ` : `
-          <div style="background: var(--bg-frame); border-color: var(--border-subtle);" class="relative rounded-2xl overflow-hidden border shadow-md">
-            <div style="border-color: var(--border-subtle); background: var(--bg-surface);" class="flex items-center justify-between px-4 py-2.5 border-b">
-              <div class="flex items-center gap-1.5">
-                <span class="w-2.5 h-2.5 rounded-full bg-rose-400/70"></span>
-                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/70"></span>
-                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/70"></span>
-              </div>
-              <div style="background: var(--bg-pill); color: var(--text-soft);" class="px-3 py-0.5 rounded-md text-[11px] font-mono truncate max-w-[200px]">
-                ${p.demoUrl ? new URL(p.demoUrl).hostname : 'preview'}
-              </div>
-              <div class="w-8"></div>
-            </div>
-            <div class="aspect-[16/10] overflow-hidden bg-slate-950">
-              <img id="proj-img-${idx}" src="${p.images[0].src}" alt="${p.title}" class="frame-img w-full h-full object-cover object-top" />
-            </div>
+          <div style="background: var(--bg-subtle);" class="h-48 overflow-hidden border-b border-[var(--border-color)]">
+            <img src="${p.images[0].src}" alt="${p.title}" class="w-full h-full object-cover object-top" />
           </div>
         `;
 
         return `
-          <article class="reveal grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            <div class="lg:col-span-7 ${imageColOrder}">
-              <div style="border-color: var(--border-subtle);" class="studio-frame rounded-3xl p-4 sm:p-5 bg-gradient-to-br ${p.gradient} border">
-                ${visualStage}
-                <div class="flex flex-wrap items-center justify-between gap-2 mt-3.5 px-1">
-                  <div class="flex flex-wrap gap-1.5">
-                    ${p.images.map((im, imgIdx) => `
-                      <button onclick="switchShot(${idx}, ${imgIdx}, this)" data-group="${idx}" style="background: ${imgIdx === 0 ? 'var(--btn-primary-bg)' : 'var(--bg-pill)'}; color: ${imgIdx === 0 ? 'var(--btn-primary-text)' : 'var(--text-muted)'}; border-color: var(--border-subtle);" class="shot-btn-${idx} px-2.5 py-1 rounded-lg text-xs font-medium border cursor-pointer transition">
-                        ${im.label}
-                      </button>
-                    `).join("")}
-                  </div>
-                  <span style="color: var(--text-soft);" class="text-xs font-mono">${p.isMobile ? 'Mobile App' : 'Web Platform'}</span>
+          <article class="card-surface rounded-2xl overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative cursor-pointer group" onclick="openModal('${p.id}')">
+                ${preview}
+                <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white backdrop-blur-sm">
+                  ${p.badge}
+                </span>
+                <span class="absolute bottom-2.5 right-3 px-2.5 py-1 rounded-md text-[11px] font-semibold bg-slate-900/80 text-white opacity-90 group-hover:opacity-100 transition">
+                  Preview Screens (${p.images.length})
+                </span>
+              </div>
+
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <h3 style="color: var(--text-main);" class="text-base font-bold">${p.title}</h3>
+                  <span style="background: var(--accent-soft); color: var(--accent-text);" class="text-[11px] font-semibold px-2 py-0.5 rounded shrink-0">${p.metric}</span>
+                </div>
+                <p style="color: var(--text-muted);" class="text-xs leading-relaxed">${p.desc}</p>
+                <div class="flex flex-wrap gap-1.5 mt-3">
+                  ${p.tech.map(t => `<span style="background: var(--bg-subtle); color: var(--text-muted);" class="px-2 py-0.5 rounded text-[11px] font-medium">${t}</span>`).join("")}
                 </div>
               </div>
             </div>
 
-            <div class="lg:col-span-5 space-y-4 ${textColOrder}">
-              <div class="inline-flex items-center gap-2 text-xs font-semibold ${p.accentColor}">
-                <span>${p.num}</span>
-                <span class="w-6 h-[1px] bg-current opacity-50"></span>
-                <span>${p.tag}</span>
+            <div style="border-color: var(--border-color);" class="px-5 py-3 border-t flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                ${p.demoUrl ? `<a href="${p.demoUrl}" target="_blank" rel="noreferrer" style="background: var(--btn-bg); color: var(--btn-text);" class="px-3 py-1.5 rounded-lg text-xs font-semibold hover:opacity-90 transition">Live Demo ↗</a>` : ""}
+                ${p.githubUrl ? `<a href="${p.githubUrl}" target="_blank" rel="noreferrer" style="border-color: var(--border-color); color: var(--text-main);" class="px-3 py-1.5 rounded-lg border text-xs font-semibold hover:opacity-75 transition">GitHub ↗</a>` : ""}
               </div>
-              <h3 style="color: var(--text-main);" class="text-2xl sm:text-3xl font-bold">${p.title}</h3>
-              <p style="color: var(--text-muted);" class="text-sm sm:text-base leading-relaxed">${p.desc}</p>
-              <div class="flex flex-wrap gap-2 pt-1">
-                ${p.tech.map(t => `<span style="background: var(--bg-pill); border-color: var(--border-subtle); color: var(--text-main);" class="px-3 py-1 rounded-full border text-xs">${t}</span>`).join("")}
-              </div>
-              <div class="flex flex-wrap items-center gap-3 pt-3">
-                ${p.demoUrl ? `
-                  <a href="${p.demoUrl}" target="_blank" rel="noreferrer" class="px-5 py-2.5 rounded-xl bg-gradient-to-r ${p.btnGrad} text-slate-950 text-xs font-bold hover:opacity-90 transition shadow-md">
-                    Live Demo ↗
-                  </a>
-                ` : ""}
-                ${p.githubUrl ? `
-                  <a href="${p.githubUrl}" target="_blank" rel="noreferrer" style="background: var(--bg-pill); border-color: var(--border-subtle); color: var(--text-main);" class="px-5 py-2.5 rounded-xl border text-xs font-semibold hover:opacity-80 transition">
-                    GitHub Repo ↗
-                  </a>
-                ` : ""}
-              </div>
+              <button onclick="openModal('${p.id}')" style="color: var(--accent-text);" class="text-xs font-semibold cursor-pointer hover:underline">Screens</button>
             </div>
           </article>
         `;
       }).join("");
     }
 
-    function focusPhone(projIdx, imgIdx) {
-      const btn = document.querySelectorAll(`.shot-btn-${projIdx}`)[imgIdx];
-      switchShot(projIdx, imgIdx, btn);
-    }
-
-    function switchShot(projIdx, imgIdx, btn) {
-      const p = PROJECTS[projIdx];
-      const mainImg = document.getElementById(`proj-img-${projIdx}`);
-      mainImg.style.opacity = "0.35";
-      setTimeout(() => {
-        mainImg.src = p.images[imgIdx].src;
-        mainImg.style.opacity = "1";
-      }, 120);
-
-      if (p.isMobile) {
-        const others = p.images.filter((_, i) => i !== imgIdx);
-        const p1 = document.getElementById(`phone-${projIdx}-1`);
-        const p2 = document.getElementById(`phone-${projIdx}-2`);
-        if (p1 && others[0]) p1.src = others[0].src;
-        if (p2 && others[1]) p2.src = others[1].src;
-      }
-
-      document.querySelectorAll(`.shot-btn-${projIdx}`).forEach(b => {
-        b.style.background = "var(--bg-pill)";
-        b.style.color = "var(--text-muted)";
-      });
-      if (btn) {
-        btn.style.background = "var(--btn-primary-bg)";
-        btn.style.color = "var(--btn-primary-text)";
-      }
-    }
-
-    function setTheme(theme) {
-      document.documentElement.setAttribute("data-theme", theme);
-      localStorage.setItem("seif-portfolio-theme", theme);
-      document.querySelectorAll(".theme-btn").forEach(btn => {
-        const active = btn.dataset.setTheme === theme;
+    function updateFilterButtons() {
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        const active = btn.dataset.filter === currentFilter;
         if (active) {
-          btn.style.background = "var(--btn-primary-bg)";
-          btn.style.color = "var(--btn-primary-text)";
+          btn.style.background = "var(--btn-bg)";
+          btn.style.color = "var(--btn-text)";
         } else {
-          btn.style.background = "transparent";
+          btn.style.background = "var(--bg-subtle)";
           btn.style.color = "var(--text-muted)";
         }
       });
     }
 
-    renderProjects();
-    document.querySelectorAll(".theme-btn").forEach(btn => {
-      btn.addEventListener("click", () => setTheme(btn.dataset.setTheme));
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentFilter = btn.dataset.filter;
+        updateFilterButtons();
+        renderProjects();
+      });
     });
-    const savedTheme = localStorage.getItem("seif-portfolio-theme") || "dark";
-    setTheme(savedTheme);
+
+    function openModal(id) {
+      const p = PROJECTS.find(item => item.id === id);
+      if (!p) return;
+      document.getElementById("modal-title").textContent = p.title;
+      document.getElementById("modal-sub").textContent = p.desc;
+      document.getElementById("modal-img").src = p.images[0].src;
+
+      document.getElementById("modal-thumbs").innerHTML = p.images.map((im, idx) => `
+        <button onclick="setModalImg('${im.src}', this)" style="background: ${idx === 0 ? 'var(--btn-bg)' : 'var(--bg-subtle)'}; color: ${idx === 0 ? 'var(--btn-text)' : 'var(--text-muted)'};" class="modal-thumb-btn px-2.5 py-1 rounded-md text-xs font-medium cursor-pointer transition">
+          ${im.label}
+        </button>
+      `).join("");
+
+      let linksHtml = "";
+      if (p.demoUrl) linksHtml += `<a href="${p.demoUrl}" target="_blank" rel="noreferrer" style="background: var(--btn-bg); color: var(--btn-text);" class="px-3 py-1.5 rounded-lg text-xs font-semibold">Live Demo ↗</a>`;
+      if (p.githubUrl) linksHtml += `<a href="${p.githubUrl}" target="_blank" rel="noreferrer" style="border-color: var(--border-color); color: var(--text-main);" class="px-3 py-1.5 rounded-lg border text-xs font-semibold">GitHub ↗</a>`;
+      document.getElementById("modal-links").innerHTML = linksHtml;
+
+      document.getElementById("gallery-modal").classList.remove("hidden");
+    }
+
+    function setModalImg(src, btn) {
+      document.getElementById("modal-img").src = src;
+      document.querySelectorAll(".modal-thumb-btn").forEach(b => {
+        b.style.background = "var(--bg-subtle)";
+        b.style.color = "var(--text-muted)";
+      });
+      btn.style.background = "var(--btn-bg)";
+      btn.style.color = "var(--btn-text)";
+    }
+
+    function closeModal() {
+      document.getElementById("gallery-modal").classList.add("hidden");
+    }
+
+    document.getElementById("gallery-modal").addEventListener("click", (e) => {
+      if (e.target.id === "gallery-modal") closeModal();
+    });
+
+    // Theme toggle
+    const themeToggle = document.getElementById("theme-toggle");
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      localStorage.setItem("seif-portfolio-theme-v2", theme);
+      themeToggle.textContent = theme === "light" ? "Dark Mode" : "Light Mode";
+    }
+    themeToggle.addEventListener("click", () => {
+      const curr = document.documentElement.getAttribute("data-theme");
+      applyTheme(curr === "light" ? "dark" : "light");
+    });
+
+    applyTheme(localStorage.getItem("seif-portfolio-theme-v2") || "light");
+    updateFilterButtons();
+    renderProjects();
 
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-        }
+        if (entry.isIntersecting) entry.target.classList.add("visible");
       });
-    }, { threshold: 0.1 });
-
+    }, { threshold: 0.08 });
     document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
   </script>
 </body>
