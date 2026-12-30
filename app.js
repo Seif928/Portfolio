@@ -866,6 +866,7 @@
       googlePlay: { label: "Google Play", icon: "store", primary: true },
       appStore: { label: "App Store", icon: "phone", primary: true },
       demo: { label: "Web Demo", icon: "external", primary: true },
+      dashboard: { label: "Admin Dashboard", icon: "external", primary: false },
       github: { label: "GitHub", icon: "code", primary: false },
       repo: { label: "GitHub", icon: "code", primary: false },
       figma: { label: "Design", icon: "external", primary: false },
