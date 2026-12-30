@@ -222,11 +222,12 @@ const portfolioData = {
       featuredLabel: "Featured Website",
       category: "web",
       description:
-        "An Arabic perfume storefront with a responsive catalog, a persistent cart, checkout, and order tracking.",
+        "An Arabic perfume storefront with a responsive catalog, persistent cart, checkout, order tracking, and an interactive admin & analytics dashboard.",
       highlights: [
         "Responsive Arabic RTL storefront serving live catalog data from Supabase",
         "Filterable browsing across perfumes, body splash, mukhamaria, and body spray",
-        "Persistent shopping cart, checkout flow, and order tracking"
+        "Persistent shopping cart, checkout flow, and order tracking",
+        "Interactive Admin & Analytics Dashboard (/dashboard) for order management, revenue metrics, promo/gift tracking, and review moderation"
       ],
       screenshots: [
         {
@@ -251,7 +252,8 @@ const portfolioData = {
         }
       ],
       urls: {
-        live: "https://twilightperfumes.com"
+        live: "https://twilightperfumes.com",
+        dashboard: "https://twilightperfumes.com/dashboard"
       },
       tags: ["Next.js", "React", "TypeScript", "Supabase"]
     },
