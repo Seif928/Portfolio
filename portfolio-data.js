@@ -211,8 +211,7 @@ const portfolioData = {
         }
       ],
       urls: {
-        demo: "https://fixo-web-blue.vercel.app/",
-        github: "https://github.com/Seif928/Fixo"
+        demo: "https://fixo-web-blue.vercel.app/"
       },
       tags: ["Flutter", "NestJS", "PostgreSQL", "Riverpod"]
     },
