@@ -252,7 +252,7 @@ const portfolioData = {
       ],
       urls: {
         live: "https://twilightperfumes.com",
-        dashboard: "https://twilightperfumes.com/dashboard"
+        dashboard: "https://twilightperfumes.com/dashboard?access=twilight-admin-2026"
       },
       tags: ["Next.js", "React", "TypeScript", "Supabase"]
     },
